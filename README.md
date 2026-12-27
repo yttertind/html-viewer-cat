@@ -31,7 +31,7 @@ Mail programs show less than a browser does. The [HTML email preview](https://ht
   <img src="pictures/email-light.webp" alt="The email check: a list of the styles that Gmail and classic Outlook drop, with the line each one stands on">
 </picture></a>
 
-Need an email to start from? There are [24 free HTML email templates](https://htmlviewercat.dev/email-templates).
+Need an email to start from? There are [40 free HTML emails](https://htmlviewercat.dev/email-templates), built like the ones that Airbnb, Uber, Netflix and other brands send.
 
 ## Link to a page of your own
 
