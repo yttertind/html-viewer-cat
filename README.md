@@ -13,7 +13,7 @@ Paste HTML and see the page. A free HTML viewer in your browser, with the code o
 
 - **Shows the page while you type.** HTML, CSS and JavaScript can stand in the same document.
 - **Opens files.** Choose, drop or paste a file of up to 100 MB. If the page needs pictures, styles or scripts from other files, the viewer names them and takes them in.
-- **Tries other screens.** Phone, tablet, or any width you choose.
+- **Tries other screens.** An iPhone, a Pixel, an iPad, a MacBook, a monitor, or any width you choose.
 - **Finds mistakes.** The console shows errors and everything the page logs.
 - **Gives it back.** Download the page as HTML, PNG or PDF, or share it as a link.
 - **Works as an app.** Install it from Chrome or Edge, and it [opens `.html` files from their folder](https://htmlviewercat.dev/blog/open-html-file#app).
@@ -24,7 +24,7 @@ It speaks English, [Arabic](https://htmlviewercat.dev/ar), [French](https://html
 
 ## Check an HTML email
 
-Mail programs show less than a browser does. The [HTML email preview](https://htmlviewercat.dev/html-email-preview) lists what Gmail, Outlook and Apple Mail drop from your code, with the line. It compares your code with the tables of [Can I email](https://www.caniemail.com).
+Email clients show less than a browser does. The [HTML email preview](https://htmlviewercat.dev/html-email-preview) lists what Gmail, Outlook and Apple Mail drop from your code, with the line. It compares your code with the tables of [Can I email](https://www.caniemail.com).
 
 <a href="https://htmlviewercat.dev/html-email-preview"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="pictures/email-dark.webp">
