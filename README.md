@@ -33,7 +33,24 @@ Email clients show less than a browser does. The [HTML email preview](https://ht
 
 Need an email to start from? There are [40 free HTML emails](https://htmlviewercat.dev/email-templates), built like the ones that Airbnb, Uber, Netflix and other brands send.
 
-## Link to a page of your own
+## Open an HTML file from GitHub
+
+GitHub shows an HTML file as code. Change `github.com` in its address to `htmlviewercat.dev/github`, and you see the page, with the styles, scripts and pictures of its project:
+
+- The code: [github.com/yttertind/html-viewer-cat/blob/main/example/index.html](https://github.com/yttertind/html-viewer-cat/blob/main/example/index.html)
+- The page: [htmlviewercat.dev/github/yttertind/html-viewer-cat/blob/main/example/index.html](https://htmlviewercat.dev/github/yttertind/html-viewer-cat/blob/main/example/index.html)
+
+Put such a link in your own readme, and people see your page with one click. There is a button for it:
+
+[![Open in HTML Viewer Cat](badge.svg)](https://htmlviewercat.dev/github/yttertind/html-viewer-cat/blob/main/example/index.html)
+
+```md
+[![Open in HTML Viewer Cat](https://raw.githubusercontent.com/yttertind/html-viewer-cat/main/badge.svg)](https://htmlviewercat.dev/github/owner/project/blob/main/index.html)
+```
+
+You can also [paste the address of a file](https://htmlviewercat.dev/github), and read there what comes along and what doesn’t.
+
+## Link to a page that is not on GitHub
 
 A link to the viewer can carry a whole page. That is handy in a readme, a lesson or a bug report: one click, and the reader sees the page and can change it.
 
@@ -64,7 +81,7 @@ print("https://htmlviewercat.dev/#z=" + packed.decode().rstrip("="))
 
 To show only the page, without the editor, write `/preview#z=` in place of `/#z=`. A long page makes a long link, and some chat programs cut those off.
 
-There is a button for it as well:
+The same button works here:
 
 [![Open in HTML Viewer Cat](badge.svg)](https://htmlviewercat.dev/#z=H4sIAAAAAAAC_12Ry07DMBBF9_2KISy6ygspUCVuNmzYILHgB9x4kozqR2Q70Ajx70yaCiRW8_LcczUWd8p1cZkQxmh0uxNrAC3tcEzQJtyIFDW2L6i1E_lW7ESIyxoBTk4t8AW9s7GGh2K65GVWQVhCRJPO1ICiMGm51DB4Ug1w3mFKPA01dGgj-gYM2XREGkbWKIviY-SW9APZGooGTrI7D97NVtVwLx9V1T810DntPNdlVR7KHr5XK3OMzv6aITuip8hIqRTZoYasQgMlGpZ0XqHf1K9p6qWimS0dpss_4kb4I_b9ihP57QTCSLLrJcRYtu8jBeYNCJ00yBZAgiZ7zkTO0_XRzaSznabufEwib2QRL_GZTfM54Aj7V3Sf-6R98xgCGBT5tsSsfIOx2vWzfgAbSobAvQEAAA)
 
