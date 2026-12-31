@@ -1,0 +1,12 @@
+{
+  "name": "yttertind",
+  "owner": { "name": "Yttertind", "url": "https://github.com/yttertind" },
+  "description": "HTML Viewer Cat for Claude: see an HTML page, and share it as a link.",
+  "plugins": [
+    {
+      "name": "html-viewer-cat",
+      "source": "./plugin",
+      "description": "Turn an HTML file into a link that anyone can open, with the whole page inside the link."
+    }
+  ]
+}

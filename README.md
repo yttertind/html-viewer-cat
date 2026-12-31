@@ -89,6 +89,16 @@ The same button works here:
 [![Open in HTML Viewer Cat](https://raw.githubusercontent.com/yttertind/html-viewer-cat/main/badge.svg)](https://htmlviewercat.dev/#z=...)
 ```
 
+## Let Claude make the link
+
+This project is also a plugin for Claude. Ask Claude to share an HTML file, and you get a link with the whole page in it, with its styles, scripts and pictures. In Claude Code, install it with:
+
+```
+/plugin install html-viewer-cat --marketplace yttertind/html-viewer-cat
+```
+
+Then ask, for example, "Share report.html as a link". [What it runs and sends](plugin/README.md) is written down beside it.
+
 ## Guides
 
 - [How to open an HTML file](https://htmlviewercat.dev/blog/open-html-file) on a computer, an iPhone or an Android phone

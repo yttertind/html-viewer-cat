@@ -1,0 +1,11 @@
+{
+  "name": "html-viewer-cat",
+  "displayName": "HTML Viewer Cat",
+  "version": "1.0.0",
+  "description": "Turn an HTML file into a link that anyone can open, with the whole page inside the link. Nothing is uploaded, and nobody needs an account.",
+  "author": { "name": "Yttertind", "url": "https://github.com/yttertind" },
+  "homepage": "https://htmlviewercat.dev",
+  "repository": "https://github.com/yttertind/html-viewer-cat",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["html", "html preview", "html viewer", "share", "html email"]
+}
