@@ -1,0 +1,50 @@
+:root {
+  --ink: #15181f;
+  --sky: #a6d5f7;
+  --button: #15181f;
+  --on-button: #fff;
+  --window: url(day.svg);
+}
+
+.night {
+  --ink: #eef4ff;
+  --sky: #16244d;
+  --button: #ffd02e;
+  --on-button: #15181f;
+  --window: url(night.svg);
+}
+
+body {
+  box-sizing: border-box;
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem;
+  color: var(--ink);
+  background: var(--sky) var(--window) right bottom / auto min(60%, 55vw) no-repeat;
+  font: 1.05rem/1.55 system-ui, sans-serif;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+main {
+  max-width: 30rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font: 400 2.6rem/1.1 Georgia, serif;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+button {
+  padding: 0.6rem 1.1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  color: var(--on-button);
+  background: var(--button);
+  font: inherit;
+  cursor: pointer;
+}
